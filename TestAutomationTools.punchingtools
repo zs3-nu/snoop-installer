@@ -1,0 +1,740 @@
+{
+  "$id": "1",
+  "Version": "V5",
+  "Cartridges": [
+    {
+      "$id": "2",
+      "ToolId": "6c89ed86-c087-46b5-941b-85c9944b9700",
+      "CartridgeId": "1a5146b5-494d-4563-d803-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "3",
+          "AssemblyId": "131e4940-7cc1-4ece-242a-08de28ee1558",
+          "CamId": "36700000",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 4.0,
+          "SheetThicknessTolerance": 4.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Schutz 70mm",
+          "PunchFixturePosition": {
+            "$id": "4",
+            "PunchFixturePositionId": "84093fd2-9851-48f5-c389-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "5",
+              "PunchId": "6e97b189-8c9c-4d32-7c37-08de28ee1574",
+              "ScanCode": null,
+              "Length": 10.0,
+              "ToolType": 36,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "WhisperTool": false,
+              "Measures": []
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "6",
+            "DieFixturePositionId": "18d03aed-9379-496a-5fd8-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "7",
+              "DieId": "67450897-9bef-494f-13f6-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 36,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": -1,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "8",
+        "DieFixtureId": "a68d9216-5b24-4718-d0ee-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "6"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "9",
+        "PunchFixtureId": "753989df-c7ca-4d05-d9c1-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "4"
+          }
+        ]
+      },
+      "Description": "",
+      "DieHeight": 30.0,
+      "StripperType": 0,
+      "CartridgeName": "36700000",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "10",
+      "ToolId": "f19bb211-6c0a-4368-846c-6fbd1837ba87",
+      "CartridgeId": "444555dc-e9c7-4807-d804-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "11",
+          "AssemblyId": "e1be27d6-4175-4ec0-242b-08de28ee1558",
+          "CamId": "54700003",
+          "AngleMountingPosition": 20.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 2.0,
+          "SheetThicknessTolerance": 0.5,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Multishear",
+          "PunchFixturePosition": {
+            "$id": "12",
+            "PunchFixturePositionId": "7d4f45cd-e500-4d01-c38a-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "13",
+              "PunchId": "9286ef14-f680-4aa7-7c38-08de28ee1574",
+              "ScanCode": null,
+              "Length": 44.1,
+              "ToolType": 27,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 6155,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "14",
+                  "Description": 1,
+                  "Value": 76.2
+                },
+                {
+                  "$id": "15",
+                  "Description": 2,
+                  "Value": 5.0
+                },
+                {
+                  "$id": "16",
+                  "Description": 32,
+                  "Value": 8.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "17",
+            "DieFixturePositionId": "de8d9f21-0fe3-46de-5fd9-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "18",
+              "DieId": "cd8194dc-cbd4-446d-13f7-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 27,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 6155,
+              "DieType": -1,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "19",
+        "DieFixtureId": "698ba7c7-dd97-425c-d0ef-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "17"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "20",
+        "PunchFixtureId": "d2eb75d7-5c72-4379-d9c2-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "12"
+          }
+        ]
+      },
+      "Description": "Multishear",
+      "DieHeight": 40.0,
+      "StripperType": 2,
+      "CartridgeName": "54700003",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "21",
+      "ToolId": "0252df61-d15c-40e7-99f6-80d32b0db341",
+      "CartridgeId": "ae06e91a-9a27-4937-d805-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "22",
+          "AssemblyId": "86f78742-5e3b-4799-242c-08de28ee1558",
+          "CamId": "54700001",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Rund  1.0mm ",
+          "PunchFixturePosition": {
+            "$id": "23",
+            "PunchFixturePositionId": "094b3b6a-cb6d-420d-c38b-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "24",
+              "PunchId": "c5426117-79d6-45cf-7c39-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 10,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "25",
+                  "Description": 3,
+                  "Value": 1.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "26",
+            "DieFixturePositionId": "df713cde-ead1-4476-5fda-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "27",
+              "DieId": "4b293298-80f8-4b48-13f8-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 10,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "28",
+        "DieFixtureId": "fc46aca3-f47c-44da-d0f0-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "26"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "29",
+        "PunchFixtureId": "65d7626e-d2e8-4674-d9c3-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "23"
+          }
+        ]
+      },
+      "Description": "",
+      "DieHeight": 30.0,
+      "StripperType": 2,
+      "CartridgeName": "54700001",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "30",
+      "ToolId": "05e17070-6215-44ef-9c29-bde08ef79dec",
+      "CartridgeId": "c63297e9-e037-44cc-d806-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "31",
+          "AssemblyId": "aab2cd2b-9a50-41f2-242d-08de28ee1558",
+          "CamId": "54700005",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Recht 56x5mm",
+          "PunchFixturePosition": {
+            "$id": "32",
+            "PunchFixturePositionId": "af852700-dffd-4e7b-c38c-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "33",
+              "PunchId": "fd2431a0-71d5-4567-7c3a-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 4,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "WhisperTool": true,
+              "Measures": [
+                {
+                  "$id": "34",
+                  "Description": 1,
+                  "Value": 56.0
+                },
+                {
+                  "$id": "35",
+                  "Description": 2,
+                  "Value": 5.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "36",
+            "DieFixturePositionId": "aa9e30d0-7607-4f36-5fdb-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "37",
+              "DieId": "5a5bf732-16b1-488a-13f9-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 4,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "38",
+        "DieFixtureId": "1afd192e-d995-49a8-d0f1-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "36"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "39",
+        "PunchFixtureId": "9c5dea5f-f29a-45c0-d9c4-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "32"
+          }
+        ]
+      },
+      "Description": "",
+      "DieHeight": 30.0,
+      "StripperType": 2,
+      "CartridgeName": "54700005",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "40",
+      "ToolId": "5c5d2df3-3b48-4945-b4df-16eb5c47acf8",
+      "CartridgeId": "8ab9ebdc-bf5a-49f5-d807-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "41",
+          "AssemblyId": "a6104e43-136d-43b2-242e-08de28ee1558",
+          "CamId": "54700004",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Quadr 30.0mm",
+          "PunchFixturePosition": {
+            "$id": "42",
+            "PunchFixturePositionId": "423f6a97-3876-4f1c-c38d-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "43",
+              "PunchId": "80f8d1a1-e5ca-42b6-7c3b-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 3,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "44",
+                  "Description": 1,
+                  "Value": 30.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "45",
+            "DieFixturePositionId": "99ea1912-0fe7-42c0-5fdc-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "46",
+              "DieId": "63ff1bf7-512d-4b89-13fa-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 3,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "47",
+        "DieFixtureId": "82514697-194e-4a76-d0f2-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "45"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "48",
+        "PunchFixtureId": "4dba6c99-0cdd-471e-d9c5-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "42"
+          }
+        ]
+      },
+      "Description": "",
+      "DieHeight": 30.0,
+      "StripperType": 2,
+      "CartridgeName": "54700004",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "49",
+      "ToolId": "52066bb7-d735-4fd4-8298-b1bc566dcca8",
+      "CartridgeId": "254d93d6-31a0-4150-d808-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "50",
+          "AssemblyId": "b99162af-2d99-4e80-242f-08de28ee1558",
+          "CamId": "01200000",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Rund 20mm",
+          "PunchFixturePosition": {
+            "$id": "51",
+            "PunchFixturePositionId": "affe7508-5b23-47a6-c38e-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "52",
+              "PunchId": "490ed21a-fe63-436a-7c3c-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "53",
+                  "Description": 3,
+                  "Value": 20.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "54",
+            "DieFixturePositionId": "d9fa3629-4b2c-4164-5fdd-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "55",
+              "DieId": "07cbe28a-a2ad-4324-13fb-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "56",
+        "DieFixtureId": "b2db8c53-612f-4a15-d0f3-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "54"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "57",
+        "PunchFixtureId": "6fecb734-ccd5-44c6-d9c6-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "51"
+          }
+        ]
+      },
+      "Description": "",
+      "DieHeight": 30.0,
+      "StripperType": 2,
+      "CartridgeName": "54700002",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "58",
+      "ToolId": "6d90ddcb-74b1-4990-9fa4-04ef0122dcbd",
+      "CartridgeId": "6e87c7f1-edb9-408d-d809-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "59",
+          "AssemblyId": "63bb0256-ac7f-4b5f-2430-08de28ee1558",
+          "CamId": "54700000",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": -1.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Tool ohne Abstreifer",
+          "PunchFixturePosition": {
+            "$id": "60",
+            "PunchFixturePositionId": "5305366f-558c-4d90-c38f-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "61",
+              "PunchId": "8d7ccb48-b722-4418-7c3d-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 10,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "62",
+                  "Description": 3,
+                  "Value": 1.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "63",
+            "DieFixturePositionId": "028d9ef6-56e7-48d8-5fde-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "64",
+              "DieId": "ff2e2dca-3e44-4612-13fc-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 1,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "65",
+        "DieFixtureId": "b2d85404-e640-4022-d0f4-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "63"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "66",
+        "PunchFixtureId": "32bf9719-50f4-475d-d9c7-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "60"
+          }
+        ]
+      },
+      "Description": "Tool ohne Abstreifer",
+      "DieHeight": 30.0,
+      "StripperType": 1,
+      "CartridgeName": "54700000",
+      "CartridgeSize": 2
+    },
+    {
+      "$id": "85",
+      "ToolId": "ea648943-4880-43d0-d80c-08de28ee1550",
+      "CartridgeId": "ea648943-4880-43d0-d80c-08de28ee1550",
+      "ScanCode": null,
+      "Assemblies": [
+        {
+          "$id": "86",
+          "AssemblyId": "d8b31ff6-e900-49c9-2433-08de28ee1558",
+          "CamId": "54700006",
+          "AngleMountingPosition": 0.0,
+          "RequiresDynamicDie": false,
+          "UsableWithoutPunchSupportPosition": true,
+          "UsableWithoutDieSupportPosition": false,
+          "UsableWithPunchSupportPosition": false,
+          "UsableWithDieSupportPosition": false,
+          "StripperPenetrationDepth": 0.0,
+          "SheetThickness": 5.0,
+          "SheetThicknessTolerance": 5.0,
+          "ZeroPointOffsetX": 0.0,
+          "ZeroPointOffsetY": 0.0,
+          "DieAngle": 0.0,
+          "Description": "Recht 76.2x5mm",
+          "PunchFixturePosition": {
+            "$id": "87",
+            "PunchFixturePositionId": "79c09228-2914-4ee5-c392-08de28ee1571",
+            "Position": 1,
+            "Punch": {
+              "$id": "88",
+              "PunchId": "ab3dec0f-1a75-4ea2-7c40-08de28ee1574",
+              "ScanCode": null,
+              "Length": 37.8,
+              "ToolType": 4,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "WhisperTool": false,
+              "Measures": [
+                {
+                  "$id": "89",
+                  "Description": 1,
+                  "Value": 76.2
+                },
+                {
+                  "$id": "90",
+                  "Description": 2,
+                  "Value": 5.0
+                }
+              ]
+            }
+          },
+          "DieFixturePosition": {
+            "$id": "91",
+            "DieFixturePositionId": "fc5afdd6-fed1-46bf-5fe1-08de28ee155f",
+            "Position": 1,
+            "Die": {
+              "$id": "92",
+              "DieId": "08acaec8-1f51-4756-13ff-08de28ee1568",
+              "ScanCode": null,
+              "ToolType": 4,
+              "StrokeCountMax": 0,
+              "StrokeCountCurrent": 0,
+              "DieType": 0,
+              "Measures": []
+            }
+          }
+        }
+      ],
+      "DieFixture": {
+        "$id": "93",
+        "DieFixtureId": "e116048d-c274-4820-d0f7-08de28ee156d",
+        "ScanCode": null,
+        "Capacity": 1,
+        "DieFixturePositions": [
+          {
+            "$ref": "91"
+          }
+        ]
+      },
+      "PunchFixture": {
+        "$id": "94",
+        "PunchFixtureId": "dda1db97-d9a4-4b02-d9ca-08de28ee157a",
+        "ScanCode": null,
+        "Capacity": 1,
+        "PunchFixturePositions": [
+          {
+            "$ref": "87"
+          }
+        ]
+      },
+      "Description": "Recht 76.2x5mm",
+      "DieHeight": 30.0,
+      "StripperType": 2,
+      "CartridgeName": "54700006",
+      "CartridgeSize": 2
+    }
+  ]
+}
